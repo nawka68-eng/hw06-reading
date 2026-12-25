@@ -5,10 +5,10 @@ let bigDays = 0;
 for (let day = 1; day <= 7; day++) {
   const pages = 10 + day;
   // your code here
-  console.log('day',day,'pages',pages);
 if ( day === 4){
     continue;
 }
+console.log('day',day,'pages',pages);
 sum += pages;
 if (pages > 13){
     bigDays++;
